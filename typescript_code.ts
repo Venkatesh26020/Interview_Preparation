@@ -1,3 +1,5 @@
+export {};
+
 // filter the even numbers
 let element:number[]=[1,2,4,3,6,5,10,12];
 let even:number[]=element.filter((num)=>{return num%2===0})
@@ -39,3 +41,21 @@ let word:string='My Name is Venkatesh';
 let left=0;
 let right=word.length-1;
 let char=word.split('');
+let result=''
+while(left<right){
+    if(char[left]===' '){
+        left++
+    }
+    else if(char[right]===' '){
+        right--
+    }
+    else{
+        let temp=char[left];
+        char[left]=char[right];
+        char[right]=temp;
+        left++;
+        right--;
+    }
+    result=char.join('')
+}
+console.log('Reverse of the sentence is:'+result);
