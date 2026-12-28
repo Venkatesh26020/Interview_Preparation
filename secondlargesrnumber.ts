@@ -1,15 +1,25 @@
-let numbers=[10,20,22,21,13,14];
-let largest=-Infinity;
-let secondlargest=-Infinity;
-for(let i=0;i<=numbers.length-1;i++){
-    let current=numbers[i];
-    if(current>largest){
-        secondlargest=largest;
-        largest=current
-    }
-    else if(current>secondlargest && current<largest){
-        secondlargest=current;
+const numbers = [10, 20, 22, 21, 13, 14];
 
+function findSecondLargest(values: readonly number[]): number | undefined {
+    let largest = -Infinity;
+    let secondLargest = -Infinity;
+
+    for (const current of values) {
+        if (current > largest) {
+            secondLargest = largest;
+            largest = current;
+        } else if (current > secondLargest && current < largest) {
+            secondLargest = current;
+        }
     }
+
+    return secondLargest === -Infinity ? undefined : secondLargest;
 }
-console.log(`Second largest number is:`+secondlargest)
+
+const secondLargest = findSecondLargest(numbers);
+
+console.log(
+    secondLargest === undefined
+        ? "No second largest number"
+        : `Second largest number is: ${secondLargest}`,
+);

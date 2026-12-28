@@ -1,4 +1,5 @@
 "use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
 function vowelcount(str) {
     let count = 0;
     let char = str.toLocaleLowerCase();
@@ -10,3 +11,4 @@ function vowelcount(str) {
     return count;
 }
 console.log(vowelcount('I am working in Prodapt Solutions Company'));
+//# sourceMappingURL=vowelcount.js.map

@@ -1,4 +1,5 @@
 "use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
 function firstnonrepeating(str) {
     let freq = {};
     for (const char of str) {
@@ -27,3 +28,4 @@ function lastnonrepeating(str) {
     return frequency;
 }
 console.log(lastnonrepeating('aaAbbBB'));
+//# sourceMappingURL=Nonrepeatingcharacter.js.map

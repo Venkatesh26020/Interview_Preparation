@@ -1,4 +1,5 @@
 "use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
 function charoccurance(str) {
     let freq = {};
     for (const char of str) {
@@ -7,3 +8,4 @@ function charoccurance(str) {
     return freq;
 }
 console.log(charoccurance('Venkatesh'));
+//# sourceMappingURL=characteroccurance.js.map

@@ -1,4 +1,5 @@
 "use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
 function repeatingcharacter(str) {
     let freq = {};
     for (const char of str) {
@@ -41,3 +42,4 @@ for (let i = 0; i <= word.length - 1; i++) {
     }
 }
 console.log(`The resultant string is:` + result);
+//# sourceMappingURL=Repeatingcharacter.js.map

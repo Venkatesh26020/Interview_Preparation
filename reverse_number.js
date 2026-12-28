@@ -1,4 +1,5 @@
 "use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
 let num = 241;
 let reverse = 0;
 let rem = 0;
@@ -16,3 +17,4 @@ while (n > 0) {
     count_n++;
 }
 console.log(`Count of digits are:` + count_n);
+//# sourceMappingURL=reverse_number.js.map

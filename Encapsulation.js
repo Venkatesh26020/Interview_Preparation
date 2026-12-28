@@ -1,4 +1,5 @@
 "use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
 class Employee {
     name;
     salary;
@@ -18,3 +19,4 @@ class Employee {
 const emp = new Employee();
 emp.department();
 emp.totalsalary();
+//# sourceMappingURL=Encapsulation.js.map
