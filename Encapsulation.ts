@@ -14,6 +14,9 @@ class Employee{
         console.log(`Total Salary is:`+(this.salary-(0.18*this.salary)));
         
     }
+    getsalary(){
+        console.log(this.salary)
+    }
 }
 const emp=new Employee();
 emp.department();
