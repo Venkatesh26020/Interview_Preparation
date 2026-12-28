@@ -1,4 +1,5 @@
 "use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
 class Student {
     rollno;
     name;
@@ -26,3 +27,4 @@ class Details extends Student {
 const A = new Details();
 A.totalmarks();
 A.namestudent();
+//# sourceMappingURL=Inheritance.js.map
